@@ -1,4 +1,4 @@
 Louis Spann
-- 22
-- CS, Finace, and ethics
+-age: 22
+-major/minor:  CS, Finace, and ethics
 
