@@ -1,4 +1,6 @@
 # gitworkflowpratice-2-2
 
-Jalil Rodriguez
+
+Jalil Rodriguez,age:21,major:comp sci
 Louis Spann 
+
